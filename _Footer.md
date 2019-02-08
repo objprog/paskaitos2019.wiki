@@ -1,0 +1,1 @@
+Kurso turinys yra aktyviai pildomas ir tobulinamas, todėl iš anksto atsiprašau už esančias klaidas ir netikslumus. Dar daugiau, būsiu labai dėkingas už visas pastabas ir komentarus, kaip šį kursą padaryti **įdomesnį ir naudingesnį**.
