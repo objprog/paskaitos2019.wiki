@@ -28,7 +28,7 @@ Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti
 
 <a name="reikalavimai"/>
 
-# Reikalavimai skirtingoms kuriamos programos versijoms
+# Reikalavimai skirtingoms programos versijoms
 
 - Reikalavimai versijai `(v0.1)` **(Terminas: 2019-02-14)**:
   - Realizuokite programą, pagal [Užduoties formuluotė](#formuluote) aprašymą ir taip, kad kiekviena iš 5-ų "rėmelio" eilučių būtų saugoma atskirame kintamajame.
