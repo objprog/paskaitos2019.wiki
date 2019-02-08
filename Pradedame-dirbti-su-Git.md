@@ -10,7 +10,7 @@ Git atsisiuntimas (visoms operacinėms systemoms): [http://git-scm.com](http://g
 | `git config --global user.email vardas.pavarde@mif.vu.lt`  | Nustatykite autoriaus (Git naudodojo) el. paštą |
 | `git config --list`  | Patikrinti vartotojo profilį |
 
-# Naujo projekto kūrimas ir klonavimas (atsisiuntimas) 
+# Naujo projekto kūrimas ir klonavimas
 
 | Git komanda | Paaiškinimas |
 | ----------- | ------------ |
