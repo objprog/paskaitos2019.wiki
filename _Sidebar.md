@@ -3,9 +3,6 @@
 **Užduotys**
 * [[1-oji užduotis]]
 * [[2-oji užduotis]]
-* [[3-oji užduotis]]
-* [[4-oji užduotis]]
-* [[5-oji užduotis]]
 
 <a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
 
