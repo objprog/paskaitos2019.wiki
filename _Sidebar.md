@@ -2,7 +2,7 @@
 
 **Praktinės užduotys**
 - [[1-oji užduotis]]
-  - [[1-osios užduoties analizė]]
+  - [[1-osios užduoties sprendimo analizė]]
 - [[2-oji užduotis]]
 
 <a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
