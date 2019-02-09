@@ -31,11 +31,12 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 - **Reikalavimai versijai `(v0.1)` (Terminas: 2018-02-15 🕒)**
 
-  1. Pagal užduoties reikalavimus realizuokite programą, kuri nuskaito vartotojų įvedamus reikiamus duomenis:
+  - Pagal užduoties reikalavimus realizuokite programą, kuri nuskaito vartotojų įvedamus reikiamus duomenis:
     - studento vardą ir pavardę; 
     - namų darbų ir egzamino rezultatą;
 
     Baigus duomenų įvedimą, suskaičiuoja galutį balą ir juos pateikia į ekraną tokiu ar panašiu pavidalu (kur galutinis apskaičiuotas balas pateikiamas dviejų skaičių po kablelio tikslumu):
+
     ```
     Pavardė     Vardas       VidGalutinis
     -------------------------------------
@@ -44,7 +45,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     ...
     ```
 
-  2. Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į:
+  - Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į:
     ```
     Pavardė     Vardas       VidGalutinis  MedGalutinis
     ---------------------------------------------------
@@ -52,13 +53,13 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Rimas       Kurtinaitis  y.yy          y.yy
     ...
     ```
-  3. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus. Šią dalį realizuoti reiktų dviem būdais, kur namų darbų rezultatus saugant į:
+  2. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus. Šią dalį realizuoti reiktų dviem būdais, kur namų darbų rezultatus saugant į:
     - `C` masyvą.
     - `std::vector` tipo konteinerį.
 
     Atliekant šią užduotį galite sukurti du atskirus (`*.cpp`) failus (arba du projektus), tačiau nuo versijos `v0.2` (žr. žemiau) naudosime tik realizaciją su vector'iais. 
 
-  4. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
+  3. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
 
 - **Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-22 🕒)**
 
@@ -79,7 +80,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Rimas       Kurtinaitis  y.yy          y.yy
     ...
     ```
-**Reikalavimai output’ui**: studentai turi būti surūšiuoti pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
+  **Reikalavimai output’ui**: studentai turi būti surūšiuoti pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
 
 - **Reikalavimai versijai `(v0.3)` (Terminas: 2018-03-01)**
 
@@ -95,7 +96,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
           // kodas, kuris apdoroja išimtis
     }
     ```
- __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
+   __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
 
 - **Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-09)**
 
