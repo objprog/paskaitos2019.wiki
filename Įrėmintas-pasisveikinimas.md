@@ -42,4 +42,4 @@ Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti
   - Galutinėje versijoje repozicijos `README` faile turi būti aprašyta: 
     - ką programa atlieka;
     - visi programos releasai;
-    - įdiegimo instrukcija.
+    - įdiegimo instrukcija ir kaip programa naudotis.
