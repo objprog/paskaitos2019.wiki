@@ -3,14 +3,14 @@
 # Turinys
 
 - [Užduoties formuluotė](#formuluote)
+- [Reikalavimai skirtingoms programos versijoms](#reikalavimai)
+  - [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
+  - [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
+  - [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
+  - [Reikalavimai versijai (v0.4)](#reik-versijai-0.4)
+  - [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
+  - [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 - [Vertinimo kriterijai](#vertinimas)
-- [Reikalavimai versijai (v0.1)](#reik-versijai-0.1)
-- [Reikalavimai versijai (v0.2)](#reik-versijai-0.2)
-- [Reikalavimai versijai (v0.3)](#reik-versijai-0.3)
-- [Reikalavimai versijai (v0.4)](#reik-versijai-0.4)
-- [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
-- [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
-- [Versijos (v0.1) kūrimas](#versijos-0.1-kurimas)
 
 <a name="formuluote"/>
 
@@ -29,9 +29,11 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 # Reikalavimai skirtingoms programos versijoms
 
-- **Reikalavimai versijai `(v0.1)` (Terminas: 2018-02-15 🕒)**
+<a name="reik-versijai-0.1"/>
 
-  - Pagal užduoties reikalavimus realizuokite programą, kuri nuskaito vartotojų įvedamus reikiamus duomenis:
+## Reikalavimai versijai `(v0.1)` (Terminas: 2018-02-15 🕒)
+
+  1. Pagal aprašytus užduoties reikalavimus realizuokite programą, kuri nuskaito vartotojų įvedamus reikiamus duomenis:
     - studento vardą ir pavardę; 
     - namų darbų ir egzamino rezultatą;
 
@@ -45,7 +47,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     ...
     ```
 
-  - Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į:
+  2. Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į:
     ```
     Pavardė     Vardas       VidGalutinis  MedGalutinis
     ---------------------------------------------------
@@ -53,17 +55,19 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Rimas       Kurtinaitis  y.yy          y.yy
     ...
     ```
-  2. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus. Šią dalį realizuoti reiktų dviem būdais, kur namų darbų rezultatus saugant į:
+  3. Papildykite programą taip, kad ji veiktų ir tokiu atveju, kai namų darbų skaičius (_n_) yra nežinomas iš anksto, t.y. tik įvedimo metu vartotojas nuspręndžia kuomet jis jau įvedė visų namų darbų rezultatus. Šią dalį realizuoti reiktų dviem būdais, kur namų darbų rezultatus saugant į:
     - `C` masyvą.
     - `std::vector` tipo konteinerį.
 
     Atliekant šią užduotį galite sukurti du atskirus (`*.cpp`) failus (arba du projektus), tačiau nuo versijos `v0.2` (žr. žemiau) naudosime tik realizaciją su vector'iais. 
 
-  3. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
+  4. Papildykite programą taip, kad būtų galimybė, jog mokinio gautieji balai už namų darbus bei egzaminą būtų generuojami atsitiktinai.
 
-- **Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-22 🕒)**
+<a name="reik-versijai-0.2"/>
 
-  5. Papildykite programos versiją (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failo. Todėl sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
+## Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-22 🕒)
+
+  - Papildykite programos versiją (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failo. Todėl sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
     ```
     Pavardė     Vardas      ND1  ND2   ND3  ND4  ND5  Egzaminas
     Vardas1     Pavardė1    8    9     10   6    10   9
@@ -71,7 +75,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     ...
     ```
 
-  6. Papildykite programą taip, nuskaičiuos duomenis iš failo, kur išvedimas pleriminariai atrodytų taip:
+  - Papildykite programą taip, nuskaičiuos duomenis iš failo, kur išvedimas pleriminariai atrodytų taip:
 
     ```
     Pavardė     Vardas       VidGalutinis  MedGalutinis
@@ -80,14 +84,17 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Rimas       Kurtinaitis  y.yy          y.yy
     ...
     ```
-  **Reikalavimai output’ui**: studentai turi būti surūšiuoti pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
+    **Reikalavimai output’ui**: studentai turi būti surūšiuoti pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
+    
 
-- **Reikalavimai versijai `(v0.3)` (Terminas: 2018-03-01)**
+<a name="reik-versijai-0.3"/>
 
-  7. Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
+## Reikalavimai versijai `(v0.3)` (Terminas: 2018-03-01 🕒)
+
+  - Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras;
     - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. **header (*.h)**) failus, t.y. tokiu būdu turėtumete sukurtame projekte turėti kelis *.cpp failus, kaip ir kelis *.h failus.
-  8. Kur tikslinga, bent minimaliai panaudokite išimčių valdymą (angl. __Exception Handling__)
+  - Kur tikslinga, bent minimaliai panaudokite išimčių valdymą (angl. __Exception Handling__)
 
     ```c++
     try {  // išimtys yra apdorojamos žemiau
@@ -96,9 +103,11 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
           // kodas, kuris apdoroja išimtis
     }
     ```
-   __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
+      __Kam viso to reikia?__ O pvz. kas atsitiks, jeigu failas, kurį bandote atidaryti neegzistuoja; arba bandote gauti masyvo elementą, kuris neegzistuoja?
 
-- **Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-09)**
+<a name="reik-versijai-0.4"/>
+
+## Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-09 🕒)
 
   9. Patobulinkite (jeigu reikia `v0.1` realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
   10. Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
@@ -109,7 +118,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.5"/>
 
-### Reikalavimai versijai (v0.5) (Terminas: 2018-03-20)
+## Reikalavimai versijai (v0.5) (Terminas: 2018-03-20)
 
 __Konteinerių testavimas.__
 
@@ -122,7 +131,7 @@ T.y., jeigu Jūs susikurėte struktūrą __Studentai__ (ar kaip jūs ją pavadin
 
 <a name="reik-versijai-1.0"/>
 
-### Reikalavimai versijai (v1.0) (Preliminarus terminas: 2018-03-22)
+## Reikalavimai versijai (v1.0) (Preliminarus terminas: 2018-03-22)
 
 __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas realizaciją.__ 
 
