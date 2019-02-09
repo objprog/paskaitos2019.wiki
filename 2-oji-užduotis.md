@@ -67,7 +67,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.2"/>
 
-## Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-22 🕒)
+## Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-15 🕒)
 
   - Papildykite programos versiją (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failo. Todėl sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
     ```
@@ -91,7 +91,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.3"/>
 
-## Reikalavimai versijai `(v0.3)` (Terminas: 2018-03-01 🕒)
+## Reikalavimai versijai `(v0.3)` (Terminas: 2018-02-22 🕒)
 
   - Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras;
@@ -109,82 +109,69 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.4"/>
 
-## Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-09 🕒)
+## Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-01 🕒)
 
-  9. Patobulinkite (jeigu reikia `v0.1` realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
-  10. Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
+  - Patobulinkite (jeigu reikia pagal `v0.1` paskutinę užduotį turimą realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
+  - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
       - Studentai, kurių **galutinis balas < 5.0** galėtume vadinti “vargšiukai”, “nuskriaustukai” ir pan.
       - Studentai, kurių __galutinis balas >= 5.0 galėtume vadinti "kietiakiai", "galvočiai" ir pan.
 
-  11. Atlikite programos veikimo greičio (spartos) analizę, t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų kūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais keturiais skirtingo įrašų dydžio duomenų failais.
+  - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų kūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais penkiais skirtingo įrašų dydžio duomenų failais.
 
 <a name="reik-versijai-0.5"/>
 
-## Reikalavimai versijai (v0.5) (Terminas: 2018-03-20)
+## Reikalavimai versijai (v0.5) (Terminas: 2018-03-09 🕒)
 
-__Konteinerių testavimas.__
+  - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais turite naudoti tuos pačius **fiksuotus** sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
+    - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
+    - [std::list](http://en.cppreference.com/w/cpp/container/list)
+    - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
 
- 12. Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais __privalote__ naudoti tuos pačius sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
-     - [vector](http://en.cppreference.com/w/cpp/container/vector)
-     - [list](http://en.cppreference.com/w/cpp/container/list)
-     - [deque](http://en.cppreference.com/w/cpp/container/deque)
-
-T.y., jeigu Jūs susikurėte struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki šiol naudojote `std::vector<Studentai>`, tai turite ištirti ar pasikeistų ir kaip pasikeistų sparta, jei naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
+    T.y., jeigu Jūs turite susikurę struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki šiol naudojote `std::vector<Studentai>`, tai turite ištirti: ar pasikeistų ir kaip pasikeistų sparta, jei vietoje `std::vector<Studentai>` naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
 
 <a name="reik-versijai-1.0"/>
 
-## Reikalavimai versijai (v1.0) (Preliminarus terminas: 2018-03-22)
+## Reikalavimai versijai `(v1.0)` (Terminas: 2018-03-17 🕒)
 
-__Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas realizaciją.__ 
+  - __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas ("vargšiukų" ir "kietiakų") realizaciją:__ t.y. visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
- 13. Visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
+    - <u>__1 strategija__</u>: Bendro __studentai__ konteinerio (`vector`, `list` ir `deque` tipų) skaidymas (rūšiavimas) __į du naujus to paties tipo konteinerius__: "__vargšiukų__" ir "__kietiakų__". Tokiu būdu tas pats studentas yra dvejuose konteineriuose: bendrame __studentai__ ir viename iš suskaidytų (__vargšiukai__ arba __kietiakai__). Nesunku pastebėti, kad tokia strategija yra neefektyvi užimamos atminties atžvilgiu (įsitikinkite tuo!), tačiau šiame žingsnyje svarbiausia yra patyrinėti, kaip programos veikimo sparta priklauso nuo konteinerio tipo?
+    - __<u>2 strategija</u>__: Bendro studentų konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant tik vieną naują konteinerį__: "__vargšiukai__". Tokiu būdu, jei studentas yra vargšiukas, jį turime  įkelti į naująjį "__vargšiukų__" konteinerį ir ištrinti iš bendro __studentai__ konteinerio. Po šio žingsnio __studentai__ konteineryje liks vien tik __kietiakai__. Atminties atveju tai efektyviau, tačiau dažni trynimai gali būti "_skausmingi_", ypač tam tikro tipo konteineriams.
 
- - __1 strategija__: Bendro __studentai__ konteinerio (`vector`, `list` ir `deque` tipų) skaidymas (rūšiavimas) __panaudojant du naujus konteinerius__: "__vargšiukų__" ir "__kietiakų__". Tokiu būdu tas pats studentas yra dvejuose konteineriuose: __studentai__ ir (__vargšiukai__ arba __kietiakai__). Nesunku pastebėti, kad tokia strategija yra neefektyvi užimamos atminties atžvilgiu, tačiau kaip dėl spartos priklausomai nuo konteinerio tipo?
- - __2 strategija__: Bendro studentų konteinerio (`vector`, `list` ir `deque`) skaidymas (rūšiavimas) __panaudojant tik vieną naują konteinerią__: "__vargšiukai__". Tokiu būdu, jei studentas yra vargšiukas, jį turime  įkelti į "__vargšiukų__" konteinerį ir ištrinti ir bendro __studentai__ konteinerio. Tokiu būdu, __studentai__ konteineryje liks vien tik __kietiakai__. Atminties atveju tai efektyviau, tačiau dažni trynimai gali būti "_skausmingi_", ypač tam tikro tipo konteineriams.
+    P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš šių dviejų aukščiau aprašytų strategijų, turėsite palyginti tris strategijas: Jūsų ir abi aukščiau aprašytas strategijas.
 
-P.s. Jeigu Jūsų šiuo metu realizuota strategija nesutampa nė su viena iš šių dviejų strategijų, turėsite palyginti tris strategijas: Jūsų ir aukščiau aprašytas dvi strategijas.
+  - Programos efektyvumas stipriai gali priklausyti ne tik nuo naudojamo konteinerio tipo, tačiau ir nuo naudojamų algoritmų. Susipažinkite su žemiau pateiktais algoritmais:
+    - [std::find](https://en.cppreference.com/w/cpp/algorithm/find)
+    - [std::find_if](https://en.cppreference.com/w/cpp/algorithm/find)
+    - [std::search](https://en.cppreference.com/w/cpp/algorithm/search) 
+    - [std::copy](https://en.cppreference.com/w/cpp/algorithm/copy)
+    - [std::remove](https://en.cppreference.com/w/cpp/algorithm/remove)
+    - [std::remove_if](https://en.cppreference.com/w/cpp/algorithm/remove)
+    - [std::remove_copy](https://en.cppreference.com/w/cpp/algorithm/remove_copy)
+    - [std::remove_copy_if](https://en.cppreference.com/w/cpp/algorithm/remove_copy)
+    - [std::transform](https://en.cppreference.com/w/cpp/algorithm/transform)
+    - [std::partition](https://en.cppreference.com/w/cpp/algorithm/partition)
+    - [std::stable_partition](https://en.cppreference.com/w/cpp/algorithm/stable_partition)
 
- 14. Programos efektyvumas stipriai gali priklausyti ne tik nuo naudojamo konteinerio tipo, tačiau ir nuo naudojamų algoritmų. Susipažinkite su žemiau pateiktais algoritmais:
+    ir pabandykite iš jų atsirinkti ir pritaikyti tinkamus algoritmus studentų dalijimo procedūrai paspartinti (optimizuoti) ant vieno fiksuoto konteinerio - **vektoriaus**. Palyginkite programos veikimo spartą po šių pakeitimų.
 
-     ```c++
-     std::find
-     std::find_if
-     std::search 
-     std::copy
-     std::remove
-     std::remove_if
-     std::remove_copy
-     std::remove_copy_if
-     std::transform
-     std::partition
-     std::stable_partition
-     ```
+  - Galutinėje versijoje `v1.0` turi būti pateikta:
 
-ir pabandykite pritaikyti tinkamus algoritmus studentų dalijimo procedūrai paspartinti (optimizuoti). Palyginkite programos veikimo spartą. Visą eksperimentą atlikite tik ant vieno fiksuoto konteinerio - __vektoriaus__.
-
- 15. Galutinėje versijoje turi būti pateikta:
-
-  - Tvarkinga __github__ repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE  "šiukšlių".
-  - `README.md` faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
-  - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame `README.md` faile.
-  - Parengta įdiegimo instrukcija, t.y. paruoštas __make__ `Makefile` (Unix OS atveju) arba __cmake__ `CMakeLists.txt` (bet kokiai OS).
+    - Tvarkinga __github__ repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE  "šiukšlių".
+    - `README.md` faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
+    - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame `README.md` faile.
+    - Parengta įdiegimo instrukcija, t.y. paruoštas __make__ `Makefile` (Unix OS atveju) arba __cmake__ `CMakeLists.txt` (bet kokios OS atveju).
 
 <a name="vertinimas"/>
 
 # Vertinimo kriterijai
 
-Iki versijos (`v0.5`) svarbiausia, kad Jūsų programos atliktų tai, kas yra prašoma užduotyse. Jeigu yra prašomą kažką naudoti, pvz. antraštės (__header__) failus ar iššimtis (__exceptions__) - vadinasi juos ir turite naudoti. Tačiau tikrai nebus baudžiama už tai, jeigu Jūsų realizacijos nebus labai efektyvios ar "modernios". Yra daug būdų, kaip tą patį rezultatą pasiekti, todėl Jūsų realizacijos yra vienas iš būdų. Per paskaitas mano parodomas, yra galbūt tas pats, o galbūt kitas būdas. Kolegos padaro galbūt dar kitais būdais - tikslas, kad kuo daugiau pabandyti, ir padiskutuoti, kas yra geriau tam tikrame konteksta. 
+- Iki versijos `(v0.5)` svarbiausia, kad Jūsų programos atliktų tai, kas yra prašoma užduotyse. Jeigu yra prašomą kažką panaudoti, pvz. antraštės (__header__) failus, iššimtis (__exceptions__) ir pan. - vadinasi juos ir turite panaudoti Jūsų realizacijose. Tačiau tikrai nebus baudžiama už tai, jeigu Jūsų realizacijos nebus labai efektyvios ar "modernios" - tą mes mokysimės ir tobulėsime viso kurso (kaip ir tolesnio gyvenimo) metu - svarbu daryti sąvarankiškai, tačiau diskutuoti su kolegomis ir dėstytojais drąsiai! 
+- Tuomet natūralus klausimas - o už ką gi bus baudžiama, jeigu yra svarbu tik kad veiktų? Ogi bus baudžiama už tai, jeigu veiks "bug'ovai" 😄 Pvz.:
+  - Kas nutiktų, jeigu ten kur reikia "rankomis" suvesti duomenis aš vietoj balo įvedu kažkokį kitą simbolį, pvz. "s" raidę? Ar Jūsų programa "neužlūžtų"? Juk natūralu, kad taip neturėtų įvykti, o programa tiesiog turėtų informuotų apie situaciją ir pagal ją priimtų atitinkamą sprendimą.
+  - Kas nutiktų, jeigu neįvesčiau nė vieno namų darbų? Ar nesigautų dalyba iš nulio? 
+  - Kas nutiktų, jeigu studentų duomenų failas neegzistuoja? Arba jame toje vietoje kur turi būti namų darbų/egzamino balai, būtų ne skaičius, o koks nors kitas simbolis, pvz. "s" raidė?
+- Bus vertinamas pačio darbo ir rezultatų apipavidalinimas, t.y.:
+  - Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti ir pakomentuoti Jūsų repozicijos `README.md` faile. 
 
-Tuomet natūralus klausimas - o už ką gi bus baudžiama, jeigu svarbu kad veiktų? Ogi bus baudžiama už tai, jeigu veiks "bug'ovai" 😄 Pvz.:
-
-1. Kas nutiktų, jeigu ten kur reikia rankomis suvesti duomenis aš vietoj balo įvedu kažkokį kitą simbolį, pvz. "s" raidę? Ar Jūsų programa neužlūžtų, o informuotų apie situaciją ir pagal ją priimtų atitinkamą sprendimą?
-2. Kas nutiktų, jeigu neįvesčiau nė vieno namų darbų? Ar nesigautų dalyba iš nulio? 
-3. Kas nutiktų, jeigu studentų duomenų failas neegzistuoja? Arba jame toje vietoje kur turi būti namų darbų/egzamino balai, būtų ne skaičius, o kitas simbolis, pvz. 'ss raidė?
-
-Tuomet bus vertinamas pačio darbo apipavidalinimas, t.y.:
-
-4. Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti ir pakomentuoti repozicijos `README.md` faile. 
-
-Galiausiai, bus atsižvelgiama į suplanuotų darbų atlikimo grafiko, t.y. bus baudžiama:
-
-5. Už nustatytų terminų nesilaikymo.
+- Galiausiai, bus atsižvelgiama į suplanuotų darbų atlikimo grafiko, t.y. bus baudžiama: už nustatytų terminų nesilaikymą.
