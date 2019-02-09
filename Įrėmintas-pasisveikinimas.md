@@ -32,8 +32,14 @@ Programa turi nuskaityti vartotojo **vardą** (pvz. Remigijus) ir **atspausdinti
 
 - Reikalavimai versijai `(v0.1)` **(Terminas: 2019-02-14 ❤️)**:
   - Realizuokite programą, pagal [Užduoties formuluotė](#formuluote) aprašymą ir taip, kad kiekviena iš 5-ų "rėmelio" eilučių būtų saugoma atskirame kintamajame.
+  - Realizuotą programą turite patalpinti github (ar alternatyvioje, pvz. gitlab, bitbucket) repozicijoje, kurioje būtų tik Jūsų kurti (_source_) failai, t.y. jokių naudojamo IDE "šiukšlių".
+  - Kiekvienai iš versijų, sukurkite atskirą releas'ą.
 - Reikalavimai versijai `(v0.2)` **(Terminas: 2019-02-14 ❤️)**:
   - Modifikuokite versiją `(v0.1)` taip, kad jeigu vartotojas yra moteris, tuomet vietoj `"Sveikas, "` rašytų `"Sveika, "`.
 - Reikalavimai galutinei pirmosios užduoties versijai `(v1.0)` **(Terminas: 2019-02-14 ❤️)**:
   - Modifikuokite versiją `(v0.2)` taip, kad nereiktų kiekvienos eilutės saugoti atskirame kintamajame.
   - Realizuokite galimybę vartotojui nurodyti rėmelio plotį (eilučių skaičių), taip, kad pasisveikinimas išliktų rėmelio viduje.
+  - Galutinėje versijoje repozicijos `README` faile turi būti aprašyta: 
+    - ką programa atlieka;
+    - visi programos releasai;
+    - įdiegimo instrukcija.
