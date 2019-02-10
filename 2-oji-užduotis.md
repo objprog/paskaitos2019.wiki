@@ -113,7 +113,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Patobulinkite (jeigu reikia pagal `v0.1` paskutinę užduotį turimą realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
   - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
       - Studentai, kurių **galutinis balas < 5.0** galėtume vadinti “vargšiukai”, “nuskriaustukai” ir pan.
-      - Studentai, kurių __galutinis balas >= 5.0 galėtume vadinti "kietiakiai", "galvočiai" ir pan.
+      - Studentai, kurių **galutinis balas >= 5.0** galėtume vadinti "kietiakiai", "galvočiai" ir pan.
 
   - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų kūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais penkiais skirtingo įrašų dydžio duomenų failais.
 
