@@ -5,6 +5,7 @@
 - [Automatinis tipo nustatymas su `auto`](#auto-tipas)
 - [Bendroji inicializacija ir inicializavimo sąrašai](#bendroji-inicializacija)
 - [Diapazoniniai (*range-based*) for ciklai](#foreach)
+- [Konstantinės išraiškos (*constexpr*)](#constexpr)
 
 <a name="kas-naujo"/>
 
