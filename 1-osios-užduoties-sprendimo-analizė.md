@@ -227,6 +227,18 @@ if (e == 0 || e == eilutes - 1 || s == 0 || s == stulpeliai - 1) {
 }
 ```
 
+Pastebime, kad reiškiniuose: `e == eilutes - 1` ir `s == stulpeliai - 1` dėl `C++` galiojančių [operatorių pirmumo taisyklių](https://en.cppreference.com/w/cpp/language/operator_precedence) skliaustų dėti nebūtina, t.y.
+
+```c++
+e == eilutes - 1
+reiškia
+e == (eilutes - 1)
+o ne
+(e == eilutes) - 1
+```
+
+
+
 ## Sveikinimo, tarpų ir * simbolių spausdinimas
 
 ```c++
