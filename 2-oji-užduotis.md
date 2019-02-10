@@ -77,7 +77,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     ...
     ```
 
-  - Papildykite programą taip, nuskaičiuos duomenis iš failo, kur išvedimas pleriminariai atrodytų taip:
+  - Papildykite programą taip, kad nuskaičiuos duomenis iš failo, išvedimas pleriminariai atrodytų taip:
 
     ```
     Pavardė     Vardas       VidGalutinis  MedGalutinis
@@ -86,8 +86,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Rimas       Kurtinaitis  y.yy          y.yy
     ...
     ```
-    **Reikalavimai output’ui**: studentai turi būti surūšiuoti pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
-    
+    **Reikalavimai output’ui**: studentai **turi būti surūšiuoti** pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
 
 <a name="reik-versijai-0.3"/>
 
@@ -96,7 +95,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras;
     - Funkcijas, naujus duomenų tipus (struct’ūras) perkelkite į antraštinius (angl. **header (*.h)**) failus, t.y. tokiu būdu turėtumete sukurtame projekte turėti kelis *.cpp failus, kaip ir kelis *.h failus.
-  - Kur tikslinga, bent minimaliai panaudokite išimčių valdymą (angl. __Exception Handling__)
+  - Kur tikslinga, bent minimaliai panaudokite išimčių valdymą (angl. [Exception Handling](https://www.tutorialspoint.com/cplusplus/cpp_exceptions_handling.htm))
 
     ```c++
     try {  // išimtys yra apdorojamos žemiau
