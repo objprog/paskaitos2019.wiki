@@ -50,10 +50,10 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į šį, kur tik vienas pasirinktas Galutinis (Vid.) arba Galutinis (Med.) yra išvedamas:
 
     ```
-    Pavardė     Vardas       Galutinis (Vid.)  Galutinis (Med.)
+    Pavardė     Vardas       Galutinis (Vid.) / Galutinis (Med.)
     -----------------------------------------------------------
-    Arvydas     Sabonis      x.xx              x.xx
-    Rimas       Kurtinaitis  y.yy              y.yy
+    Arvydas     Sabonis      x.xx               x.xx
+    Rimas       Kurtinaitis  y.yy               y.yy
     ...
     ```
 
