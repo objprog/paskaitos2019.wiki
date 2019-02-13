@@ -31,7 +31,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.1"/>
 
-## Reikalavimai versijai `(v0.1)` (Terminas: 2018-02-15 🕒)
+## Reikalavimai versijai `(v0.1)` (Terminas: 2019-02-17 🕒)
 
   - Pagal aprašytus užduoties reikalavimus realizuokite programą, kuri nuskaito vartotojų įvedamus reikiamus duomenis:
     - studento vardą ir pavardę; 
@@ -67,7 +67,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.2"/>
 
-## Reikalavimai versijai `(v0.2)` (Terminas: 2018-02-15 🕒)
+## Reikalavimai versijai `(v0.2)` (Terminas: 2019-02-17 🕒)
 
   - Papildykite programos versiją (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failo. Todėl sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
     ```
@@ -90,7 +90,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.3"/>
 
-## Reikalavimai versijai `(v0.3)` (Terminas: 2018-02-22 🕒)
+## Reikalavimai versijai `(v0.3)` (Terminas: 2019-02-22 🕒)
 
   - Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras;
@@ -108,7 +108,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.4"/>
 
-## Reikalavimai versijai `(v0.4)` (Terminas: 2018-03-01 🕒)
+## Reikalavimai versijai `(v0.4)` (Terminas: 2019-03-01 🕒)
 
   - Patobulinkite (jeigu reikia pagal `v0.1` paskutinę užduotį turimą realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
   - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
@@ -119,7 +119,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.5"/>
 
-## Reikalavimai versijai (v0.5) (Terminas: 2018-03-09 🕒)
+## Reikalavimai versijai (v0.5) (Terminas: 2019-03-09 🕒)
 
   - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais turite naudoti tuos pačius **fiksuotus** sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
@@ -130,7 +130,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-1.0"/>
 
-## Reikalavimai versijai `(v1.0)` (Terminas: 2018-03-17 🕒)
+## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-17 🕒)
 
   - __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas ("vargšiukų" ir "kietiakų") realizaciją:__ t.y. visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
