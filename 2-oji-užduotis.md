@@ -40,8 +40,8 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
     Baigus duomenų įvedimą, suskaičiuoja galutį balą ir juos pateikia į ekraną tokiu ar panašiu pavidalu (kur galutinis apskaičiuotas balas pateikiamas dviejų skaičių po kablelio tikslumu):
 
     ```
-    Pavardė     Vardas       VidGalutinis
-    -------------------------------------
+    Pavardė     Vardas       Galutinis (Vid.)
+    --------------------------------------------------
     Arvydas     Sabonis      x.xx
     Rimas       Kurtinaitis  y.yy
     ...
@@ -50,10 +50,10 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Papildykite programą, kad vietoj __vidurkio__ galutinio balo skaičiavimui būtų galima naudoti ir  __medianą__. Tuomet išvedimas (output’as) turėtų atrodyti panašiai į:
 
     ```
-    Pavardė     Vardas       VidGalutinis  MedGalutinis
-    ---------------------------------------------------
-    Arvydas     Sabonis      x.xx          x.xx
-    Rimas       Kurtinaitis  y.yy          y.yy
+    Pavardė     Vardas       Galutinis (Vid.)  Galutinis (Med.)
+    -----------------------------------------------------------
+    Arvydas     Sabonis      x.xx              x.xx
+    Rimas       Kurtinaitis  y.yy              y.yy
     ...
     ```
 
@@ -80,10 +80,10 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Papildykite programą taip, kad nuskaičiuos duomenis iš failo, išvedimas pleriminariai atrodytų taip:
 
     ```
-    Pavardė     Vardas       VidGalutinis  MedGalutinis
-    ---------------------------------------------------
-    Arvydas     Sabonis      x.xx          x.xx
-    Rimas       Kurtinaitis  y.yy          y.yy
+    Pavardė     Vardas       Galutinis (Vid.) Galutinis (Med.)
+    ----------------------------------------------------------
+    Arvydas     Sabonis      x.xx             x.xx
+    Rimas       Kurtinaitis  y.yy             y.yy
     ...
     ```
     **Reikalavimai output’ui**: studentai **turi būti surūšiuoti** pagal vardus (ar pavardes) ir visi stulpeliai būtų gražiai "išlygiuoti".
