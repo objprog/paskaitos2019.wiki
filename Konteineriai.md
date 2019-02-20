@@ -206,16 +206,16 @@ Po resize(2): coll = { 1 2 },       size() = 2, capacity() = 6
 - `resize()` - **inicializuoja** vektoriaus elementus:
 
 ```cpp
-std::vector vi;
+std::vector<int> vi;
 vi.resize(4);
-vi[0] = 10; // Viskas OK
+std::cout << "vi[0] = " << vi[0]; // Viskas OK: vi[0] = 0
 ```
 - `reserve()` - išskiria vietos, bet **neinicializuoja** reikšmių!:
 
 ```cpp
-std::vector vi;
+std::vector<int> vi;
 vi.reserve(4);
-vi[0] = 10; // Undefined rezultatas
+std::cout << "vi[0] = " << vi[0]; // Undefined rezultatas
 ```
 
 ## `reserve()` pavyzdys
