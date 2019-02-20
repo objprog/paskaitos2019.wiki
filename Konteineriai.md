@@ -5,7 +5,7 @@
 - [Dinaminė atmintis C priemonėmis: `new` ir `delete`](#dinamine-atmintis-C)
 - [Automatinis STL konteinerių augimas](#automatinis-stl-augimas)
 - [Keturios svarbios STL konteinerių funkcijos](#4-stl-funkcijos)
-- - [`size()`](#size)
+  - [`size()`](#4-stl-funkcijos)
   - [`capacity()`](#capacity)
   - [`resize()`](#resize)
   - [`reserve()`](#reserve)
@@ -87,7 +87,7 @@ Maksimalus 'vector' dydis: 4611686018427387903
 
 ## `size()` funkcija
 
-<a name="4-stl-funkcijos"/><a name="size"/>
+<a name="4-stl-funkcijos"/>
 
 __1.__ `size()` nurodo, kiek elementų yra konteineryje, tačiau nenurodo, kiek atminties išskirta jiems.
 
@@ -307,7 +307,7 @@ size() = 1000
 capacity() = 1000
 ```
 
-## `swap()` triukas (`C++03/C++98`)[^3]
+## `swap()` triukas (`C++03/C++98`)
 
 ```cpp
 vector<int> v;
@@ -325,50 +325,41 @@ size() = 1000
 capacity() = 1000
 ```
 
-[^3]: Item 17: Use “the swap trick” to trim excess capacity
-
-
-# C++ konteinerių naudojimas C API (1)[^4]
-
 <a name="C-api"/>
 
-- Kai turime `std` vektorių:
+# C++ konteinerių naudojimas C API
+
+Kai turime `std` vektorių:
 
 ```cpp
 vector<int> v;
 ```
-  tai `v[0]` yra nulinio *v* elemento nuoroda (_reference_), o `&v[0]` - rodyklė (_pointer_) į tą elementą. 
-  - Vektoriaus elementai saugomi vientisame atminties bloke (kaip ir `C-array`), todėl norint perduoti `std` vektorių į `C API` funkciją, pvz.:
+
+tai `v[0]` yra nulinio *v* elemento nuoroda (_reference_), o `&v[0]` - rodyklė (_pointer_) į tą elementą. Vektoriaus elementai saugomi vientisame atminties bloke (kaip ir `C-array`), todėl norint perduoti `std` vektorių į `C API` funkciją, pvz. tokią:
 
  ```cpp
  void oldFunc(const int* pInt, size_t nEl);
  ```
 
-[^4]: Item 16: Know how to pass vector and string data to legacy APIs
-
-
-# C++ konteinerių naudojimas C API (2)
-
- - Į ją kreipiamės tokiu būdu:
+Į ją kreipiamės tokiu būdu:
 
 ```cpp
 oldFunc(&v[0], v.size());
 ```
 
- - Vienintelė problema jei __v__ tuščias (`v.size()` = 0). Tuomet `&v[0]` yra rodyklę į tai kas neegzistuoja! - ko pasekoje gaunamas neapibrėžtas (__undefined__) rezultatas. Tokiu atveju reiktų:
+Vienintelė problema jei __v__ tuščias (`v.size() = 0`). Tuomet `&v[0]` yra rodyklę į tai kas neegzistuoja! - ko pasekoje gaunamas neapibrėžtas (__undefined__) rezultatas. Tokiu atveju reiktų:
+
 
 ```cpp
-if (!v.empty()) { oldFunc(&v[0], v.size()); }
+if (!v.empty()) { 
+  oldFunc(&v[0], v.size());
+}
 ```
 
-# C++ konteinerių naudojimas C API (3)
-
- - Tačiau šis būdas netinka vietoj `std::vector` naudojant `std::string`, nes:
+- Tačiau šis būdas netinka vietoj `std::vector` naudojant `std::string`, nes:
    - nėra garantijos, kad `string` elementai yra saugomi vientisame atminties bloke.
     - nėra garantijos, kad `string` užsibaigia `null` ('\0') simboliu.
  - Tam tikslui reikia naudoti funkciją `.c_str()`, kuri grąžina `const char*` tipo rodyklę, rodančią į C-stiliaus eilutę.
-
-# C++ konteinerių naudojimas C API (4)
 
 Todėl jei C stiliaus programos kontekste:
 
@@ -385,30 +376,25 @@ Tuomet į `oldFunc()` `string` kintamojo turinį perduodame:
 
 Tai veikia, nei jei `string` yra nulinio dydžio!
 
----
-
-# C++ konteinerių naudojimas C API (5)
-
-Dar kartą pažiūrėkime į šias dvi funkcijų deklaracijas:
+Dar kartą pažiūrėkime į šias dvi persidengiančių (_overloaded_) funkcijų deklaracijas:
 
  ```cpp
  void oldFunc(const int *pInt, size_t nEl);
  void oldFunc(const char *pString);
  ```
 
-- Abiem atvejais perduodamos rodyklės į `const` rodykles. Tokiu atveju vektoriaus ar eilutės duomenys galės būti tik skaitomi - tai yra saugu ir ko mums reikia!.
+Abiem atvejais perduodamos rodyklės į `const` rodykles. Tokiu atveju vektoriaus ar eilutės duomenys galės būti tik skaitomi - tai yra saugu ir būtent tai ko mums reikia!.
 
-- __Kas nutiktų jei leistume modifikuoti__?
+__Kas nutiktų jei leistume modifikuoti__?
 
 
-# `v.begin()` ir `v.end()` (1)
+# Iteratoriai: `v.begin()` ir `v.end()`
 
 `v.begin()` ir `v.end()` grąžina iteratorius ("rodykles") į pirmąjį ir vieną po paskutinio *v* elementus.
 
-![inline, original](img/range-begin-end.png)
+![original](img/range-begin-end.png)
 
-
-# `v.begin()` ir `v.end()` (2)
+Atspausdinkime vektoriaus elementus naudojant iteratorius:
 
 
 ```cpp
@@ -430,8 +416,7 @@ int main () {
 v susideda iš: 1 2 3 4 5
 ```
 
-
-# `v.begin()` ir `v.end()` (3)
+Atspausdinkime vektoriaus elementus naudojant C++11 atsiradusį `auto`:
 
 ```cpp
 // vector::begin/end C++11 versija
@@ -450,7 +435,7 @@ int main () {
 myVector susideda iš: 1 2 3 4 5
 ```
 
-# `v.begin()` ir `v.end()` (4)
+Galiausiai, atspausdinkime vektoriaus elementus naudojant C++11 atsiradusį `auto` ir naują ciklo **for** variantą "foreach":
 
 
 ```cpp
@@ -470,7 +455,7 @@ int main () {
 myVector susideda iš: 1 2 3 4 5
 ```
 
-# Ar galime naudoti `v.begin()` vietoj &v[0]? (1)
+# Ar galime naudoti `v.begin()` vietoj &v[0]?
 
 ```cpp
 #include <iostream>
@@ -488,8 +473,6 @@ error: no match for 'operator<<' (operand types are 'std::basic_ostream<char>' a
 
 `begin()` - iteratorius, todėl `v.begin() != &v[0]`.
 
-# Ar galime naudoti `v.begin()` vietoj &v[0]? (2)
-
 ```cpp
 #include <iostream>
 #include <vector>
@@ -502,14 +485,12 @@ int main () {
 }
 ```
 
-```
+```c++
 v[0] = 1
 *v.begin() = 1
 &v[0] = 0xd80c20
 &*v.begin() = 0xd80c20
 ```
-
-# Ar galime naudoti `v.begin()` vietoj &v[0]? (3)
 
 Todėl `&v[0]` analogas naudojant `begin()` yra `&*v.begin()`.
 
