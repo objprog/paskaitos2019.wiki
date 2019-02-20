@@ -90,7 +90,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.3"/>
 
-## Reikalavimai versijai `(v0.3)` (Terminas: 2019-02-22 🕒)
+## Reikalavimai versijai `(v0.3)` (Terminas: 2019-02-24 🕒)
 
   - Atlikite versijos `(v0.2)` kodo reorganizavimą (refactoring'ą):
     - Kur tikslinga, programoje naudokite (jeigu dar nenaudojote) `struct`'ūras;
