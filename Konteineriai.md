@@ -9,8 +9,8 @@
   - [`capacity()`](#capacity)
   - [`resize()`](#resize)
   - [`reserve()`](#reserve)
-- [C++ konteinerių naudojimas C API] (#C-api)
-- [`std::array()`] (#std-array)
+- [C++ konteinerių naudojimas C API](#C-api)
+- [`std::array()`](#std-array)
 
 <a name="tipai"/>
 
@@ -494,23 +494,17 @@ v[0] = 1
 
 Todėl `&v[0]` analogas naudojant `begin()` yra `&*v.begin()`.
 
-> Frankly, if you’re hanging out with people who tell you to use v.begin() instead of &v[0], you need to rethink your social circle.[^4]
+<a name="std-array"/>
 
 # std::array
 
-<a name="std-array"/>
-
-Nuo `TR1` C++ standartinė biblioteka turi C-array apvalkalą (_wrapper_) statiniams masyvams[^5].
-
-> It is safer and has no worse performance than an ordinary array.
+Nuo `TR1` C++ standartinė biblioteka turi C-array apvalkalą (_wrapper_) statiniams masyvams.
 
 Norint juos naudoti, reikia `<array>` header'io:
 
 ```cpp
 #include <array>
 ```
-
-[^5]: Bjarne Stroustrup. The C++ Programming Language, Third Edition. MA: Addison- Wesley, 1997
 
 # `std::array` inicializavimas
 
