@@ -67,7 +67,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.2"/>
 
-## Reikalavimai versijai `(v0.2)` (Terminas: 2019-02-17 🕒)
+## Reikalavimai versijai `(v0.2)` (Terminas: 2019-02-24 🕒)
 
   - Papildykite programos versiją (`v0.1`) taip, kad būtų galima duomenis ne tik įvesti bet ir nuskaityti iš failo. Todėl sukurkite ir užpildykite failą `kursiokai.txt`, kurio (pleriminari) struktūra:
     ```
