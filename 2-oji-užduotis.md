@@ -114,14 +114,14 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
       - Studentai, kurių **galutinis balas < 5.0** galėtume vadinti “vargšiukai”, “nuskriaustukai” ir pan.
       - Studentai, kurių **galutinis balas >= 5.0** galėtume vadinti "kietiakiai", "galvočiai" ir pan.
-
-  - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. failų kūrimą irgi reikia matuoti) veikimo laiką testuojant su šiais penkiais skirtingo įrašų dydžio duomenų failais.
+  - Surūšiuotus studentus išveskite į du naujus failus.
+  - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. **failų kūrimą ir surūšiuotų studentų išvedimą į du naujus failus irgi reikia matuoti, tačiau tik šioje versijoje!**) veikimo laiką testuojant su šiais penkiais skirtingo įrašų dydžio duomenų failais.
 
 <a name="reik-versijai-0.5"/>
 
 ## Reikalavimai versijai (v0.5) (Terminas: 2019-03-09 🕒)
 
-  - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo, nes visais atvejais turite naudoti tuos pačius **fiksuotus** sugeneruotus studentų duomenų failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
+  - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo (turite naudoti tuos pačius failus visais atvejais) ir surūšiuotų studentų išvedimą į naujus failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
     - [std::list](http://en.cppreference.com/w/cpp/container/list)
     - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
