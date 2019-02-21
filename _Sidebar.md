@@ -8,6 +8,7 @@
 **Teorinė medžiaga**
  - [[Naujos C++11 funkcijos]]
  - [[Konteineriai]]
+ - [[Laiko matavimas]]
 
 <a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
 
