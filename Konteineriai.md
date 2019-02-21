@@ -9,6 +9,7 @@
   - [`capacity()`](#capacity)
   - [`resize()`](#resize)
   - [`reserve()`](#reserve)
+- [`std::vector` vs C-array spartos analizė](#vector-vs-array-benchmark)
 - [C++ konteinerių naudojimas C API](#C-api)
 - [`std::array()`](#std-array)
 
@@ -324,6 +325,107 @@ Rezultatas:
 size() = 1000
 capacity() = 1000
 ```
+
+<a name="vector-vs-array-benchmark"/>
+
+# `std::vector` vs C-array spartos analizė
+
+Čia pateikiame programinį kodą (*source code*) skirta palyginti programos veikimo spartą naudojant `std::vector` ir C-array struktūras. Scenarijus parinktas labai palankus C-array, t.y. išskiriame tam tikra skaičių (`dim*dim`) `StudentasInfo` objektų, juos visus inicializuojame, po to sunaikiname ir tą patį "darbą" pakartojame (`dim`) kartų. Išsamesni komentarai ir analizė paskaitos metu.
+
+```c++
+#include <chrono>
+#include <iostream>
+#include <string>
+#include <vector>
+
+using std::cout;
+using std::endl;
+using std::string;
+using std::vector;
+
+const size_t dim = 100;  // Dimensija (dydis)
+
+// Struktura skirta saugoti informacija apie studentus 
+struct StudentuInfo {
+  string vardas;
+  double egzaminas;
+  double nDVidurkis;
+  void info() {  // Atspausdina info apie studenta
+  	cout << "Vardas: "     << vardas << endl;
+  	cout << "egzaminas: "  << egzaminas << endl;
+  	cout << "nDVidurkis: " << nDVidurkis << endl;
+  }
+};
+
+void Array() {
+  for (size_t i = 0; i < dim; ++i) {
+    StudentuInfo* studentai = new StudentuInfo[dim * dim];
+    for (size_t j = 0; j < dim * dim; ++j) {
+      studentai[j].vardas     = "Vardas " + std::to_string(i*dim*dim+j);  // C++11: std::to_string
+      studentai[j].egzaminas  = i*j % 10;
+      studentai[j].nDVidurkis = 2*j*j % 10;
+    }
+    // studentai[dim*dim-1].info(); // Atspausdiname info (jei reikia)
+    delete[] studentai;
+  }
+}
+
+void Vector() {
+  for (size_t i = 0; i < dim; ++i) {
+	  vector<StudentuInfo> studentai;
+    studentai.resize(dim * dim);
+    // studentai.reserve(dim * dim); // Ar galime cia reserve?
+    for (size_t j = 0; j < dim * dim; ++j) {
+      studentai[j].vardas     = "Vardas " + std::to_string(i*dim*dim+j);  // C++11: std::to_string
+      studentai[j].egzaminas  = i*j % 10;
+      studentai[j].nDVidurkis = 2*i*j % 10;
+    }
+	  // studentai[dim*dim-1].info(); // Atspausdiname info (jei reikia)
+  }
+}
+
+void VectorPushBack() {
+  for (size_t i = 0; i < dim; ++i) {
+	  vector<StudentuInfo> studentai;
+    studentai.reserve(dim * dim);
+    StudentuInfo studentas;
+    for (size_t j = 0; j < dim * dim; ++j) {
+      studentas.vardas     = "Vardas " + std::to_string(i*dim*dim+j);  // C++11: std::to_string
+      studentas.egzaminas  = i*j % 10;
+      studentas.nDVidurkis = 2*j*j % 10;
+      studentai.push_back(studentas);
+    }
+    // studentai[dim*dim-1].info(); // Atspausdiname info (jei reikia)
+  }
+}
+
+int main() {
+	// Testuojame native C-array spartą
+  auto start = std::chrono::high_resolution_clock::now();  // Paleisti laiko matavimą
+  Array();
+  auto end = std::chrono::high_resolution_clock::now();    // Stabdyti laiko matavimą
+  std::chrono::duration<double> diff = end-start;          // O kas jeigu ir čia auto?
+  cout << "Array() užtruko: " << diff.count() << " s\n";
+
+  // Testuojame vector spartą naudojant resize() ir indeksus (C-array inicializavimo logika)
+  auto start2 = std::chrono::high_resolution_clock::now();  // Paleisti laiko matavimą
+  Vector();
+  auto end2 = std::chrono::high_resolution_clock::now();    // Stabdyti laiko matavimą
+  std::chrono::duration<double> diff2 = end2-start2;
+  cout << "Vector() užtruko: " << diff2.count() << " s\n";
+
+  // Testuojame vector spartą naudojant reserve() ir push_back()
+  auto start3 = std::chrono::high_resolution_clock::now();  // Paleisti laiko matavimą
+  VectorPushBack();
+  auto end3 = std::chrono::high_resolution_clock::now();    // Stabdyti laiko matavimą
+  std::chrono::duration<double> diff3 = end3-start3;
+  cout << "VectorPushBack() užtruko: " << diff3.count() << " s\n";
+
+  return 0;
+}
+```
+
+
 
 <a name="C-api"/>
 
