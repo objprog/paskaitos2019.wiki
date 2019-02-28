@@ -108,7 +108,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.4"/>
 
-## Reikalavimai versijai `(v0.4)` (Terminas: 2019-03-01 🕒)
+## Reikalavimai versijai `(v0.4)` (Terminas: 2019-03-04 🕒)
 
   - Patobulinkite (jeigu reikia pagal `v0.1` paskutinę užduotį turimą realizaciją) ir sugeneruokite __penkis__ atsitiktinius studentų sąrašų failus, sudarytus iš: 10, 100, 1000, 10000, 100000 įrašų. Vardus ir Pavardes galite generuoti "šabloninius", kaip pvz. `Vardas1 Pavarde1`, `Vardas2 Pavarde2` ir t.t.
   - Sūrušiuokite (padalinkite) studentus į dvi kategorijas:
@@ -119,7 +119,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.5"/>
 
-## Reikalavimai versijai (v0.5) (Terminas: 2019-03-09 🕒)
+## Reikalavimai versijai (v0.5) (Terminas: 2019-03-11 🕒)
 
   - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo (turite naudoti tuos pačius failus visais atvejais) ir surūšiuotų studentų išvedimą į naujus failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
@@ -130,7 +130,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-1.0"/>
 
-## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-17 🕒)
+## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-18 🕒)
 
   - __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas ("vargšiukų" ir "kietiakų") realizaciją:__ t.y. visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
