@@ -119,7 +119,7 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-0.5"/>
 
-## Reikalavimai versijai (v0.5) (Terminas: 2019-03-11 🕒)
+## Reikalavimai versijai (v0.5) (Terminas: 2019-03-12 🕒)
 
   - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo (turite naudoti tuos pačius failus visais atvejais) ir surūšiuotų studentų išvedimą į naujus failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
