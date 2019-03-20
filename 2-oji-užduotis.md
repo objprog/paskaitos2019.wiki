@@ -11,7 +11,7 @@
   - [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
   - [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 - [Vertinimo kriterijai](#vertinimas)
-- [Papildomos užduotys](#papildomos-uzduotys)
+- [Papildomos užduotys](#papildoma-uzduotis)
 
 <a name="formuluote"/>
 
@@ -178,7 +178,7 @@ P.s. Dėl ligos "padarinių" yra pratęsiamas galutinės versijos atlikimo termi
 
 - Galiausiai, bus atsižvelgiama į suplanuotų darbų atlikimo grafiko, t.y. bus baudžiama: už nustatytų terminų nesilaikymą.
 
-<a name="papildomos-uzduotys"/>
+<a name="papildoma-uzduotis"/>
 
 # Papildoma užduotis
 
