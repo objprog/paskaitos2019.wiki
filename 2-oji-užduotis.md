@@ -184,7 +184,7 @@ P.s. Dėl ligos "padarinių" yra pratęsiamas galutinės versijos atlikimo termi
 
 Ši užduotis skirta norint pasikelti balą, gautą atsiskaičius/apgynus atliktą Jūsų užduotį - "Duomenų apdorojimas".
 
-- Modifikuokite Jūsų programos versijoje `v0.4` susikurtą studentų skirstymo į dvi kategorijas (kietus ir minkštus) funkciją - `raskMinkstus()`:
+- Modifikuokite Jūsų programos versijoje `v0.4` susikurtą studentų skirstymo į dvi kategorijas (kietus ir minkštus) funkciją - `raskMinkstus()` (jei tokios funkcijos neturėjote, susikurkite, inkorporuokitą ją į Jūsų turimą programą ir tuomet atlikite žemiau nurodytas užduotis):
 
 ```cpp
 // minkštus studentus nukopijuoja į naują vektorių ir ištrina iš seno
