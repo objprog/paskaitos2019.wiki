@@ -11,6 +11,7 @@
   - [Reikalavimai versijai (v0.5)](#reik-versijai-0.5)
   - [Reikalavimai versijai (v1.0)](#reik-versijai-1.0)
 - [Vertinimo kriterijai](#vertinimas)
+- [Papildomos užduotys](#papildomos-uzduotys)
 
 <a name="formuluote"/>
 
@@ -130,7 +131,9 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
 
 <a name="reik-versijai-1.0"/>
 
-## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-18 🕒)
+## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-24 🕒)
+
+P.s. Dėl ligos "padarinių" yra pratęsiamas galutinės versijos atlikimo terminas.
 
   - __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas ("vargšiukų" ir "kietiakų") realizaciją:__ t.y. visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
@@ -174,3 +177,43 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
   - Kiekvienai versijai turi būti padarytas atskiras relyzas, o įvairūs efektyvumo tyrimai būtų išsamiai aprašyti ir pakomentuoti Jūsų repozicijos `README.md` faile. 
 
 - Galiausiai, bus atsižvelgiama į suplanuotų darbų atlikimo grafiko, t.y. bus baudžiama: už nustatytų terminų nesilaikymą.
+
+<a name="papildomos-uzduotys"/>
+
+# Papildoma užduotis
+
+Ši užduotis skirta norint pasikelti balą, gautą atsiskaičius/apgynus atliktą Jūsų užduotį - "Duomenų apdorojimas".
+
+- Modifikuokite Jūsų programos versijoje `v0.4` susikurtą studentų skirstymo į dvi kategorijas (kietus ir minkštus) funkciją - `raskMinkstus()`:
+
+```cpp
+// minkštus studentus nukopijuoja į naują vektorių ir ištrina iš seno
+vector<Studentas> raskMinkstus(vector<Studentas>& studentai) {
+    vector<Studentas> minksti;
+    vector<Studentas>::size_type i = 0;  
+    // invariantas: vektoriaus `studentai` elementai [0, i) yra "kieti"
+    while (i != studentai.size()) { 
+      if (gavoSkola(studentai[i])) {  
+        minksti.push_back(studentai[i]);
+        studentai.erase(studentai.begin() + i);  // ištrinti i-ąjį stud.
+      } else
+        ++i;  // pereiti prie kito studento
+    }
+    return minksti;  // grąžina studentus gavusius skolą
+}
+```
+
+taip, kad vietoj to, kad kiekvieną "**minkštą**" studentą ištrinti iš vektoriaus (ar kito tipo konteinerio) `studentai`:
+
+```cpp
+studentai.erase(studentai.begin() + i);  // ištrinti i-ąjį stud.
+```
+
+kiekvieną "**kietą**" studentą nukopijuokite/įterpkite į konteinerio `studentai` pradžią. Baigus ciklą (t.y. kai peržvelgsite visus studentus), panaudokite `resize()` funkciją ir iš šio `studentai` konteinerio pašalinkite perteklinius elementus (stundetus).
+
+- Panaudojus `resize()` dažnai (tame tarpe ir šiuo atveju) yra tikslinga panaudoti dar vieną funkciją. Kokią? Panaudokite ją!
+- Palyginkite (pvz. dirbant su 10000 ir 100000 studentų), kaip šios naujosios funkcijos (pavadinkime `iterpkKietus()`) našumas pagerėjo/pablogėjo lyginant su `raskMinkstus()`? Išmatuokite laiką tik šių funkcijų - visą kitą programos veiklą - ignoruokite.
+- Palyginkite ar našumas kinta, vietoj `std::vector` konteinerio naudojant `std::deque`? Neužmirškite, kad [std::deque](https://en.cppreference.com/w/cpp/container/deque) tipo konteineriams galima ne tik [push_back'inti](https://en.cppreference.com/w/cpp/container/deque/push_back) bet ir [push_front'inti](https://en.cppreference.com/w/cpp/container/deque/push_front).
+
+
+
