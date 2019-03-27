@@ -1,4 +1,4 @@
-# Vartotojų tipai 
+# Vartotojų tipų kūrimas ir jų naudojimas
 
 ## Turinys
 
