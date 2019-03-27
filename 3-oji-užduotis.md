@@ -1,4 +1,4 @@
-# Vartotojų tipų kūrimas ir jų naudojimas
+# Naujų tipų kūrimas ir jų naudojimas
 
 ## Turinys
 
