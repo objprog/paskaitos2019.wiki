@@ -4,6 +4,7 @@
 - [[1-oji užduotis]]
   - [[1-osios užduoties sprendimo analizė]]
 - [[2-oji užduotis]]
+- [[3-oji užduotis]]
 
 **Teorinė medžiaga**
  - [[Naujos C++11 funkcijos]]
