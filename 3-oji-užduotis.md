@@ -103,14 +103,14 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
   - Susikurti naują repoziciją GitHub'e.
   - Pasikeiskite nusikopijuotos repozicijos nuotolinį adresą panaudojant `git remote set-url origin` komandą terminale: 
 
-```
-git remote set-url origin https://github.com/USERNAME/NAUJA_REPOZICIJA.git
-```
+  ```
+  git remote set-url origin https://github.com/USERNAME/NAUJA_REPOZICIJA.git
+  ```
   - Nupushinkite nusikopijuotą repoziciją į GitHub'ą:
 
-```
-git push -u origin master
-```
+  ```
+  git push -u origin master
+  ```
 
 - Realizuokite programą pagal rekomendacijas ir reikalavimus pateiktus auksčiau. Manau suprantate, kad parėjus iš struktūros į klasę, reikės atlikti atitinkamus pakeitimus visame kode!
 - Palyginkite abiejų Jūsų programų: naudojančios `struct` iš ankstesniojo darbo ir naudojančio `class` tipo Studentus iš dabartinės realizacijos spartą (veikimo laiką), naudojant vieną fiksuotą konteinerį, pvz. vektorių, pačią greičiausią dalijimo strategiją ir 10000 ir 100000 dydžio failus. Gautus rezultatus aprašykite `README.md` faile.
