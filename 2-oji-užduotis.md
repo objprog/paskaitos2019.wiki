@@ -116,24 +116,32 @@ galutinis = 0.4 * vidurkis + 0.6 * egzaminas
       - Studentai, kurių **galutinis balas < 5.0** galėtume vadinti “vargšiukai”, “nuskriaustukai” ir pan.
       - Studentai, kurių **galutinis balas >= 5.0** galėtume vadinti "kietiakiai", "galvočiai" ir pan.
   - Surūšiuotus studentus išveskite į du naujus failus.
-  - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite (kuo tiksliau) __visos__ programos (t.y. **failų kūrimą ir surūšiuotų studentų išvedimą į du naujus failus irgi reikia matuoti, tačiau tik šioje versijoje!**) veikimo laiką testuojant su šiais penkiais skirtingo įrašų dydžio duomenų failais.
+  - **Atlikite programos veikimo greičio (spartos) analizę**: t.y. išmatuokite programos spartą išskiriant kiek laiko užtruko kiekvienas iš žemiau išvardintų žingsnių:
+     - failų kūrimą;
+     - duomenų nuskaitymą iš failų;
+     - studentų rūšiąvimą į dvi grupes/kategorijas;
+     - surūšiuotų studentų išvedimą į du naujus failus.
+
+Programos testavimą pakartokite ir aprašykite naudojant sugeneruotus penkis skirtingo įrašų dydžio duomenų failus.
 
 <a name="reik-versijai-0.5"/>
 
 ## Reikalavimai versijai (v0.5) (Terminas: 2019-03-12 🕒)
 
-  - __Konteinerių testavimas:__ Išmatuokite programos veikimo spartą (be failų generavimo (turite naudoti tuos pačius failus visais atvejais) ir surūšiuotų studentų išvedimą į naujus failus) priklausomai nuo naudojamo vieno iš trijų konteinerių: 
+  - __Konteinerių testavimas:__ Išmatuokite patobulintos `v0.4` realizacijos veikimo spartą priklausomai nuo naudojamo vieno iš trijų konteinerių:
     - [std::vector](http://en.cppreference.com/w/cpp/container/vector)
     - [std::list](http://en.cppreference.com/w/cpp/container/list)
     - [std::deque](http://en.cppreference.com/w/cpp/container/deque)
 
-    T.y., jeigu Jūs turite susikurę struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki šiol naudojote `std::vector<Studentai>`, tai turite ištirti: ar pasikeistų ir kaip pasikeistų sparta, jei vietoje `std::vector<Studentai>` naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
+    T.y., jeigu Jūs turite susikurę struktūrą __Studentai__ (ar kaip jūs ją pavadinote) ir iki `v0.4` naudojote `std::vector<Studentai>`, tai turite ištirti: ar pasikeistų ir kaip pasikeistų programos sparta, jei vietoje `std::vector<Studentai>` naudotumėte `std::list<Studentai>` ir `std::deque<Studentai>`.
+
+Labai svarbu, kadangi tiek failų kūrimas, tiek ir surūšiuotų rezultatų išvedimas į failus nepriklauso nuo naudojamo konteinerio, todėl šioje užduotyje reiktų matuoti tik šiuos programoje atliekamus žingsnius:
+     - duomenų nuskaitymą iš failų;
+     - studentų rūšiąvimą į dvi grupes/kategorijas;
 
 <a name="reik-versijai-1.0"/>
 
 ## Reikalavimai versijai `(v1.0)` (Terminas: 2019-03-24 🕒)
-
-P.s. Dėl ligos "padarinių" yra pratęsiamas galutinės versijos atlikimo terminas.
 
   - __Optimizuokite studentų rūšiavimo (dalijimo) į dvi kategorijas ("vargšiukų" ir "kietiakų") realizaciją:__ t.y. visiems trims konteinerių tipams (`vector`, `list` ir `deque`) išmatuokite programos veikimo spartą priklausomai nuo studentų dalijimo į dvi kategorijas strategijos:
 
