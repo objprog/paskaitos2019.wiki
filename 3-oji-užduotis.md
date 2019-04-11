@@ -121,7 +121,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 ## Reikalavimai versijai (`v1.2`) (Preliminarus terminas: 2019-04-21)
 
-- Realizuokite visus logiškus (ir tik šiuos) **operatorius** Jūsų turimai `Studentas` klasei. Pažymiu, kad nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programose - atminkite, kad Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams naudojantiems Jūsų Studentas klasę!
+- Realizuokite visus reikiamus (pagalvokite dėl "_Rule of three_") ir tinkamus (turinčius prasmę) ir tik šiuos **operatorius** Jūsų turimai `Studentas` klasei. Pažymiu, kad nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programose - atminkite, kad Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams naudojantiems Jūsų Studentas klasę!
 
 <a name="reik-versijai-1.5"/>
 
