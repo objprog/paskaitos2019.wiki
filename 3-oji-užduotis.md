@@ -95,7 +95,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-1.1"/>
 
-## Reikalavimai versijai (`v1.1`) (Preliminarus terminas: 2019-04-14)
+## Reikalavimai versijai (`v1.1`) (Preliminarus terminas: 2019-04-21)
 
 
 - Anstesnės atliktos užduoties pagrindu susikurtinę naują repoziciją, t.y., visa git istorija iki `v1.0` turi išlikti. Įprastinė procedūra būtų:
@@ -119,20 +119,20 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-1.2"/>
 
-## Reikalavimai versijai (`v1.2`) (Preliminarus terminas: 2019-04-21)
+## Reikalavimai versijai (`v1.2`) (Preliminarus terminas: 2019-04-28)
 
 - Realizuokite visus reikiamus (pagalvokite dėl "_Rule of three_") ir tinkamus (turinčius prasmę) ir tik šiuos **operatorius** Jūsų turimai `Studentas` klasei. Pažymiu, kad nebūtinai visi realizuoti operatoriai turi būti panaudoti Jūsų programose - atminkite, kad Jūs kuriate/kursite programas ne tik sau, todėl įvertinkite ko gali prireikti ateities vartotojams naudojantiems Jūsų Studentas klasę!
 
 <a name="reik-versijai-1.5"/>
 
-## Reikalavimai versijai (`v1.5`) (Preliminarus Terminas: 2019-04-28)
+## Reikalavimai versijai (`v1.5`) (Preliminarus Terminas: 2019-05-05)
 
 - Vietoje Jūsų turimos vienos `Studentas` (ar kažkaip kitaip pavadintos) klasės sukurkite dvi: __bazinę__ klasę, skirtą bendrai aprašyti _žmogų_ ir tuomet iš jos išvestinę (__derived__) klasę - `Studentas`.
 - Padarykite, kad žmogui skirta __bazinė__ klasė būtų abstrakčioji klasė, t.y. nebūtų galima sukurti žmogaus tipo objektų, o tik objektus gautus iš jos išvestinių klasių.
 
 <a name="reik-versijai-2.0"/>
 
-## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-05)
+## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-12)
 
 
 - Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
