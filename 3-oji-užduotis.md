@@ -7,6 +7,7 @@
 - [Reikalavimai versijai (`v1.2`)](#reik-versijai-1.2)
 - [Reikalavimai versijai (`v1.5`)](#reik-versijai-1.5)
 - [Reikalavimai versijai (`v2.0`)](#reik-versijai-2.0)
+- [Papildoma užduotis](#papildoma-uzduotis)
 
 <a name="formuluote"/>
 
@@ -142,4 +143,23 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
    - README.md faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
    - Parengta naudojimosi instrukcija, t.y. pagrindiniai žingsniai aprašyti tame pačiame README.md faile.
    - Parengta įdiegimo instrukcija, t.y. paruoštas make Makefile (Unix OS atveju) arba cmake CMakeLists.txt (bet kokiai OS).
+
+<a name="papildoma-uzduotis"/>
+
+# Papildoma užduotis (norintiems gauti papildomų balų)
+
+Ši užduotis skirta norint pasikelti balą, gautą atsiskaičius/apgynus atliktą Jūsų darbą. Tačiau pirma pradėkime nuo trumpo "moralo".
+
+Programavimo mokymosi procesas yra labai panašus į užsienio kalbos mokymasį - norint gerai išmokti, turi nuolat treniruotis. Todėl greta paskaitų turinio, labai sveikintina, jeigu Jūs treniruotumėtės peržvelgdami įvairius online tutorial'us, pamokas youtube/coursera ir kt. šaltiniuose, kurių apstu internete. Galite vieni su kitais pasidalinti patirtimi, kurie Jums buvo geriausi. Čia pateikiu tik keletą orientacinių šaltinių:
+- http://www.cplusplus.com/doc/tutorial/
+- https://www.tutorialspoint.com/cplusplus/
+- https://www.youtube.com/user/TheChernoProject
+
+Tačiau papildomi balai nebus skirti už tai, kiek Jūs tutorial'ų papildomai pastudijuosite. Tačiau jie gali būti puiki vieta pvz. ieškant atsakymų į kažkieno klausimus! 
+
+Taigi, iš viso to seka, kad norintieji gauti iki 2 papildomų balų (t.y. maksimalus įvertinimas už šia užduotį būtų ne 10, o 12!) turite savo žiniomis pasidalinti su arba jų gauti iš [stackoverflow.com](https://stackoverflow.com/) bendruomenės! Kalbant konkrečiau Jūsų tikslas būtų kuo aktyviau "pasireikšti" klausiant ir/ar atsakinėjant į `C++` klausimus (turinčius `C++` ir susijusius tag'us): https://stackoverflow.com/questions/tagged/c%2b%2b.
+Kuo aktyvesni būsite, tuo daugiau ekstra balų gausite. Paprasta? :)
+
+P.s. mano galva, atsakinėjimas į kitų klausimus ir/arba naujų klausimų uždavimas yra vienas iš pačių efektyviausių būdų mokintis programavimo kalbos!
+
 
