@@ -126,14 +126,14 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-1.5"/>
 
-## Reikalavimai versijai (`v1.5`) (Preliminarus Terminas: 2019-05-05)
+## Reikalavimai versijai (`v1.5`) (Preliminarus Terminas: 2019-05-10)
 
 - Vietoje Jūsų turimos vienos `Studentas` (ar kažkaip kitaip pavadintos) klasės sukurkite dvi: __bazinę__ klasę, skirtą bendrai aprašyti _žmogų_ ir tuomet iš jos išvestinę (__derived__) klasę - `Studentas`.
 - Padarykite, kad žmogui skirta __bazinė__ klasė būtų abstrakčioji klasė, t.y. nebūtų galima sukurti žmogaus tipo objektų, o tik objektus gautus iš jos išvestinių klasių.
 
 <a name="reik-versijai-2.0"/>
 
-## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-12)
+## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-16)
 
 
 - Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
