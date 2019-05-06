@@ -7,10 +7,11 @@
 - [[3-oji užduotis]]
 - [[4-oji užduotis]]
 
-**Teorinė medžiaga**
+**Teorinė ir praktinė medžiaga**
  - [[Naujos C++11 funkcijos]]
  - [[Konteineriai]]
  - [[Laiko matavimas]]
+ - [[Unit testing]]
 
 <a href="https://github.com/objprog/praktika/wiki"><img src="https://www.shareicon.net/download/2016/11/14/852446_git.svg" width="50"></a>
 
