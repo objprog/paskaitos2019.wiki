@@ -136,8 +136,8 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 ## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-16)
 
 
-- Sukurkite dokumentaciją panaudojant [Doxygen](http://www.stack.nl/~dimitri/doxygen/). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
-- Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/praktika/wiki/Unit-testing). Užtenka pademonstruoti, kad supratote, kam jie reikalingi, t.y. užtenka kelių testų.
+- Sukurkite dokumentaciją panaudojant [Doxygen](http://www.doxygen.nl/manual/index.html). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
+- Realizuokite **Unit Testus** naudodami Jums labiausiai patinkantį [C++ Unit testų framework'ą](https://github.com/objprog/paskaitos2019/wiki/Unit-Testing). Užtenka pademonstruoti, kad supratote, kam jie reikalingi, t.y. užtenka kelių testų.
 - Galutinėje versijoje turi būti pateikta:
    - Tvarkinga github repozicija, kurioje būtų tik Jūsų kurti (source) failai, t.y. jokių naudojamo IDE "šiukšlių".
    - README.md faile aprašyti visi releasai, bei pakomentuoti gauti rezultatai.
