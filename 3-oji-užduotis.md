@@ -133,7 +133,7 @@ Klasės panaudojimo tikslas yra išvengti bent kelių akivaizdžių problemų/ne
 
 <a name="reik-versijai-2.0"/>
 
-## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-16)
+## Reikalavimai versijai (`v2.0`) (Preliminarus Terminas: 2019-05-19)
 
 
 - Sukurkite dokumentaciją panaudojant [Doxygen](http://www.doxygen.nl/manual/index.html). Įkelkite dokumentaciją (kaip atskirą `doxygen` katalogą) į repoziciją.
