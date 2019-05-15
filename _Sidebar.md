@@ -6,6 +6,7 @@
 - [[2-oji užduotis]]
 - [[3-oji užduotis]]
 - [[4-oji užduotis]]
+- [[5-oji užduotis]]
 
 **Teorinė ir praktinė medžiaga**
  - [[Naujos C++11 funkcijos]]
@@ -23,3 +24,4 @@
 * [[Nuotoliniai serveriai (GitHub)]]
 * [[Šakojimas ir suliejimas]]
 * [[Naudingos nuorodos]]
+
