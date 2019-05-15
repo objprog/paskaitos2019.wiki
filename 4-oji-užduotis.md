@@ -13,7 +13,7 @@ Per teorijos paskaitas besimokydami įvairias OOP koncepcijas, vystome klasę `V
 
 <a name="tyrimas"/>
 
-## Eksperimentiniai Vector klasės tyrimai (Terminas: 2019-05-12 🕒)
+## Eksperimentiniai Vector klasės tyrimai (Terminas: 2019-05-19 🕒)
 
 1. Įsitikinkite, kad Jūsų `Vector` konteineris veikia (funkcionalumo prasme) lygiai taip pat, kaip ir `std::vector ` , t.y. atkartokite visus pavyzdžius pateiktus visoms [std::vector](http://en.cppreference.com/w/cpp/container/vector) konteinerio funkcijoms ir įsitikinkite, kad gaunate tuos pačius rezultatus naudojant `Vector` objektus. Ataskaitai `README` faile reiktų aprašyti bent 5 skirtingų funkcijų (operatoriai irgi yra funkcijos) pavyzdžius. P.s. Kol kas leidžiu patiems pasirinkti tas funkcijas, vėliau bus sukonkretintos ir jos tikrai bus tos, kurios yra sudėtingesnės - todėl, kas stengiatės nelaukti "deadline" pabaigos, teoriškai gali pasirinkti paprastesnes funkcijas.
 2. Atlikite efektyvumo/spartos analizę: originalusis `std::vector` vs Jūsų `Vector`. Palyginkite (pateikite ir pakomentuokite `README` faile lentėles) kiek **vidutiniškai** laiko užtrunka `std::vector` tipo ir Jūsų `Vector` tipo tuščius vektorius užpildyti: 10000, 100000, 1000000, 10000000 ir 100000000 `int` elementų naudojant `push_back()` funkciją:
