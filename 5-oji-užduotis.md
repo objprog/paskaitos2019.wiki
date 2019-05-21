@@ -1,4 +1,4 @@
-# Asociatyvių konteinerių panaudojimas
+# `std::string` konteinerio, o taip pat ir asociatyvių konteinerių naudojimas
 
 ## Turinys
 
@@ -19,9 +19,10 @@ Akivaizdu, kad abejais atvejais realizacija veiks gana lėtai ir neefektyviai.
 ## Užduoties formuluotė
 <a name="formuluote"/>
 
-1. Suskaičiuokite, kiek kartų kiekvienas skirtingas žodis pasikartoja Jūsų tekste. Tekstą galite paimti iš betkur, pvz.: [www.delfi.lt](www.delfi.lt) naujiena ar Hario Poterio knygos puslapis/fragmentas. Tuomet realizacijos output'e (išoriniame faile) išveskite **skirtingus** žodžius (kableliai, taškai ir kiti skyrybos ženklai nėra žodžiu dalis!), kurie pasikartojo dažniau negu 1 kartą, o taip pat ir count'erį, nurodantį kiek kartų konkretus žodis pasikartojo. 
+1. Suskaičiuokite, kiek kartų kiekvienas skirtingas žodis pasikartoja Jūsų tekste. Tekstą galite paimti iš bet kur, pvz.: [www.delfi.lt](www.delfi.lt) naujiena ar Hario Poterio knygos puslapis/fragmentas. Tuomet realizacijos output'e (išoriniame faile) išveskite **skirtingus** žodžius (kableliai, taškai ir kiti skyrybos ženklai nėra žodžiu dalis!), kurie pasikartojo dažniau negu 1 kartą, o taip pat ir count'erį, nurodantį kiek kartų konkretus žodis pasikartojo. 
 2. Sukurkite *cross-reference* tipo lentelę kurioje būtų nurodyta, kurioje teksto vietoje (**kurioje(-iose) teksto eilutėse**) kiekvienas iš daugiau negu vieną kartą pasikartojantis žodis buvo paminėtas.
-3. Repozicija turi būti parengta pagal visus ankstesnių darbų galutinėms versijoms galiojančius reikalavimus.
-4. Papildoma užduotis iš šios (asociatyvių konteinerių) tematikos bus paskirta egzamino metu "individualiai"!
+3. **URL adresų suradimas Jūsų tekste**. Kaip ir pirmos užduoties atveju, tekstą galite paimti iš bet kur, račiau būtina, kad tame tekste būtų bent keli URL'ai, pateikti "pilnu" `https://www.vu.lt/` ar "sutrumpintu" pavidalu: `www.vu.lt`. Jūsų tikslas, iš to teksto išrinkti visus šiuos URL'us ir grąžiai atspausdinti ekrane (ar išvesti į failą)!
+4. Repozicija turi būti parengta pagal visus ankstesnių darbų galutinėms versijoms galiojančius reikalavimus.
+5. Papildoma užduotis iš asociatyvių konteinerių ir/ar `std::string` tematikos bus paskirta egzamino metu "individualiai"!
 
 
