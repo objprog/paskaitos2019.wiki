@@ -7,6 +7,8 @@
 - [[3-oji užduotis]]
 - [[4-oji užduotis]]
 - [[5-oji užduotis]]
+- [[Testas2019]]
+- [[Egzaminas2019]]
 
 **Teorinė ir praktinė medžiaga**
  - [[Naujos C++11 funkcijos]]
